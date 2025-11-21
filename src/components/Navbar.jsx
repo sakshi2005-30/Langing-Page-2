@@ -36,14 +36,7 @@ const Navbar = () => {
                 Pricing
               </a>
             </li>
-            <li>
-              <a
-                href="#"
-                className="font-semibold text-sm hover:text-orange-500"
-              >
-                Home
-              </a>
-            </li>
+            
             <li>
               <a
                 href="#"
